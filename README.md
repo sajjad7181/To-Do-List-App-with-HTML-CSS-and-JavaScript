@@ -41,7 +41,7 @@ todo-list-js/
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/sajjad7181/todo-list-js.git
+   git clone https://github.com/sajjad7181/To-Do-List-App-with-HTML-CSS-and-JavaScript.git
    ```
 2. Open `index.html` in your browser.
 
